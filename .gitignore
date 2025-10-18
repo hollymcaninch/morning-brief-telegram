@@ -1,0 +1,5 @@
+# Ignore Python environment files and secrets
+.venv/
+__pycache__/
+.env
+.chat_id

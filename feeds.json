@@ -1,0 +1,17 @@
+{
+  "top_news": [
+    "https://apnews.com/hub/ap-top-news?utm_source=apnews.com&utm_medium=referral&utm_campaign=rss",
+    "https://www.reuters.com/world/us/rss"
+  ],
+  "tech": [
+    "https://techcrunch.com/feed/",
+    "https://www.theverge.com/rss/index.xml"
+  ],
+  "ai": [
+    "https://www.marktechpost.com/feed/",
+    "https://www.semianalysis.com/feed"
+  ],
+  "local": [
+    "https://www.seattletimes.com/feed/"
+  ]
+}
